@@ -1,0 +1,22 @@
+# Environment variables & API secrets (CRITICAL)
+.env
+.env.*
+
+# Python virtual environments
+venv/
+.venv/
+env/
+
+# Python cache & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Generated local graph exports (optional - keep ignored if regenerated on run)
+*.graphml
+*.gml
+
+# macOS & IDE files
+.DS_Store
+.vscode/
+.idea/
