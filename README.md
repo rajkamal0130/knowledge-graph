@@ -1,6 +1,4 @@
-Copy and paste the Markdown below into your project's `README.md` file:
 
-```markdown
 # Knowledge Graph (KG) RAG Pipeline with LangChain
 
 A beginner-friendly, end-to-end **Knowledge Graph Retrieval-Augmented Generation (KG RAG)** implementation built in Python using **LangChain** and **OpenAI (`gpt-4o-mini`)**. 
